@@ -1,0 +1,92 @@
+.admin-dashboard {
+  padding: 40px 20px;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.add-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #28a745;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.add-btn:hover {
+  background: #218838;
+}
+
+.admin-table-container {
+  background: #111;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  border: 1px solid #333;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th, .admin-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #333;
+}
+
+.admin-table th {
+  background: #222;
+  font-weight: 600;
+  color: #ccc;
+}
+
+.admin-thumb {
+  width: 80px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+}
+
+.edit-action {
+  color: #ff0000;
+  transition: color 0.2s;
+}
+
+.edit-action:hover {
+  color: #cc0000;
+}
+
+.delete-action {
+  background: none;
+  border: none;
+  color: #dc3545;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.delete-action:hover {
+  color: #a71d2a;
+}
+
+.admin-loading {
+  display: flex;
+  justify-content: center;
+  padding: 100px;
+}
